@@ -1,0 +1,7 @@
+qrcode[pil]
+opencv-python
+numpy
+pillow
+scikit-image
+scipy
+matplotlib
